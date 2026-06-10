@@ -1,0 +1,46 @@
+﻿{
+"name": "Notification",
+"type": "object",
+"properties": {
+"user_id": {
+"type": "string"
+},
+"type": {
+"type": "string",
+"enum": [
+"mention",
+"reply",
+"upvote",
+"follow",
+"message",
+"badge",
+"warning",
+"system"
+]
+},
+"title": {
+"type": "string"
+},
+"message": {
+"type": "string"
+},
+"link": {
+"type": "string"
+},
+"from_user_id": {
+"type": "string"
+},
+"from_user_name": {
+"type": "string"
+},
+"is_read": {
+"type": "boolean",
+"default": false
+}
+},
+"required": [
+"user_id",
+"type",
+"title"
+]
+}

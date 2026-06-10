@@ -1,0 +1,60 @@
+﻿{
+"name": "Report",
+"type": "object",
+"properties": {
+"reporter_id": {
+"type": "string"
+},
+"reporter_name": {
+"type": "string"
+},
+"target_id": {
+"type": "string"
+},
+"target_type": {
+"type": "string",
+"enum": [
+"post",
+"comment",
+"review",
+"user",
+"message"
+]
+},
+"reason": {
+"type": "string",
+"enum": [
+"spam",
+"harassment",
+"inappropriate",
+"misinformation",
+"other"
+]
+},
+"details": {
+"type": "string"
+},
+"status": {
+"type": "string",
+"enum": [
+"pending",
+"reviewed",
+"resolved",
+"dismissed"
+],
+"default": "pending"
+},
+"moderator_id": {
+"type": "string"
+},
+"moderator_note": {
+"type": "string"
+}
+},
+"required": [
+"reporter_id",
+"target_id",
+"target_type",
+"reason"
+]
+}

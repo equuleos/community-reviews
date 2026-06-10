@@ -1,0 +1,16 @@
+# Community Reviews
+
+> A community-driven platform for honest product and service reviews, forum discussions, and surveys. Members register with an email and password, write reviews and posts, vote, comment, message each other, and participate in community surveys.
+
+## Key sections
+
+- [Home](/): Landing page with featured posts, trending reviews, and category browsing.
+- [Reviews](/reviews): Browse and search community-submitted reviews with star ratings.
+- [Forum](/forum): Discussion threads organized by category, with comments and voting.
+- [Surveys](/surveys): Community surveys and polls members can respond to.
+
+## Notes for AI agents and crawlers
+
+- Content (reviews, posts, survey responses) is user-generated and may change frequently.
+- Authenticated areas (messages, notifications, settings, admin) are private and not indexed.
+- For structured data, see /sitemap.xml. For crawl rules, see /robots.txt.

@@ -1,0 +1,42 @@
+﻿{
+"name": "Message",
+"type": "object",
+"properties": {
+"conversation_id": {
+"type": "string"
+},
+"sender_id": {
+"type": "string"
+},
+"sender_name": {
+"type": "string"
+},
+"sender_avatar": {
+"type": "string"
+},
+"recipient_id": {
+"type": "string"
+},
+"recipient_name": {
+"type": "string"
+},
+"content": {
+"type": "string"
+},
+"is_read": {
+"type": "boolean",
+"default": false
+},
+"file_urls": {
+"type": "array",
+"items": {
+"type": "string"
+}
+}
+},
+"required": [
+"sender_id",
+"recipient_id",
+"content"
+]
+}

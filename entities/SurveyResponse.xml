@@ -1,0 +1,45 @@
+﻿{
+"name": "SurveyResponse",
+"type": "object",
+"properties": {
+"survey_id": {
+"type": "string"
+},
+"respondent_id": {
+"type": "string"
+},
+"respondent_name": {
+"type": "string"
+},
+"answers": {
+"type": "array",
+"items": {
+"type": "object",
+"properties": {
+"question_id": {
+"type": "string"
+},
+"answer": {
+"type": "string"
+},
+"rating": {
+"type": "number"
+},
+"selected_options": {
+"type": "array",
+"items": {
+"type": "string"
+}
+}
+}
+}
+},
+"is_anonymous": {
+"type": "boolean",
+"default": false
+}
+},
+"required": [
+"survey_id"
+]
+}

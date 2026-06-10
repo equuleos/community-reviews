@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /messages
+Disallow: /notifications
+Disallow: /settings
+Disallow: /reset-password
+Disallow: /forgot-password
+
+Sitemap: /sitemap.xml

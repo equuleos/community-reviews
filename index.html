@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <title>Community Reviews — Honest Reviews, Real Discussions</title>
+    <meta name="description" content="Community Reviews is a place to read and write honest reviews, join discussions, take surveys, and connect with people who share your interests." />
+    <meta name="keywords" content="community reviews, product reviews, forum, discussions, ratings, surveys" />
+    <link rel="canonical" href="/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Community Reviews — Honest Reviews, Real Discussions" />
+    <meta property="og:description" content="Read and write honest reviews, join discussions, and connect with a community that shares your interests." />
+    <meta property="og:image" content="/og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Community Reviews — Honest Reviews, Real Discussions" />
+    <meta name="twitter:description" content="Read and write honest reviews, join discussions, and connect with a community that shares your interests." />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <!--
+      Content-Security-Policy is intentionally NOT set here as a <meta> tag:
+      (1) a strict `script-src 'self'` breaks Vite's dev-mode React Fast Refresh
+          inline script, and (2) `frame-ancestors` is ignored in meta tags by
+          browsers. Set CSP as a real HTTP response header at your hosting/CDN
+          layer in production. Recommended policy (see SECURITY.md):
+          default-src 'self'; img-src 'self' data: https:;
+          style-src 'self' 'unsafe-inline'; script-src 'self';
+          connect-src 'self' https://*.supabase.co wss://*.supabase.co;
+          frame-ancestors 'none'
+    -->
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

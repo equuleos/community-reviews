@@ -1,0 +1,24 @@
+﻿{
+"name": "Bookmark",
+"type": "object",
+"properties": {
+"user_id": {
+"type": "string"
+},
+"target_id": {
+"type": "string"
+},
+"target_type": {
+"type": "string",
+"enum": [
+"post",
+"review"
+]
+}
+},
+"required": [
+"user_id",
+"target_id",
+"target_type"
+]
+}

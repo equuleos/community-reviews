@@ -1,0 +1,82 @@
+﻿{
+"name": "Post",
+"type": "object",
+"properties": {
+"title": {
+"type": "string"
+},
+"slug": {
+"type": "string"
+},
+"content": {
+"type": "string",
+"description": "Rich text / markdown content"
+},
+"category_id": {
+"type": "string"
+},
+"author_id": {
+"type": "string"
+},
+"author_name": {
+"type": "string"
+},
+"author_avatar": {
+"type": "string"
+},
+"tags": {
+"type": "array",
+"items": {
+"type": "string"
+}
+},
+"upvotes": {
+"type": "number",
+"default": 0
+},
+"downvotes": {
+"type": "number",
+"default": 0
+},
+"comment_count": {
+"type": "number",
+"default": 0
+},
+"view_count": {
+"type": "number",
+"default": 0
+},
+"is_pinned": {
+"type": "boolean",
+"default": false
+},
+"is_featured": {
+"type": "boolean",
+"default": false
+},
+"is_locked": {
+"type": "boolean",
+"default": false
+},
+"status": {
+"type": "string",
+"enum": [
+"draft",
+"published",
+"archived",
+"removed"
+],
+"default": "published"
+},
+"image_urls": {
+"type": "array",
+"items": {
+"type": "string"
+}
+}
+},
+"required": [
+"title",
+"content"
+]
+}

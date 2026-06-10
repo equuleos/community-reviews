@@ -1,0 +1,52 @@
+﻿{
+"name": "Comment",
+"type": "object",
+"properties": {
+"content": {
+"type": "string"
+},
+"post_id": {
+"type": "string"
+},
+"review_id": {
+"type": "string"
+},
+"author_id": {
+"type": "string"
+},
+"author_name": {
+"type": "string"
+},
+"author_avatar": {
+"type": "string"
+},
+"parent_id": {
+"type": "string",
+"description": "Parent comment ID for nested replies"
+},
+"upvotes": {
+"type": "number",
+"default": 0
+},
+"downvotes": {
+"type": "number",
+"default": 0
+},
+"is_edited": {
+"type": "boolean",
+"default": false
+},
+"status": {
+"type": "string",
+"enum": [
+"active",
+"removed",
+"hidden"
+],
+"default": "active"
+}
+},
+"required": [
+"content"
+]
+}

@@ -1,0 +1,35 @@
+﻿{
+"name": "Vote",
+"type": "object",
+"properties": {
+"user_id": {
+"type": "string"
+},
+"target_id": {
+"type": "string",
+"description": "ID of the post, comment, or review"
+},
+"target_type": {
+"type": "string",
+"enum": [
+"post",
+"comment",
+"review"
+]
+},
+"vote_type": {
+"type": "string",
+"enum": [
+"upvote",
+"downvote",
+"like"
+]
+}
+},
+"required": [
+"user_id",
+"target_id",
+"target_type",
+"vote_type"
+]
+}
